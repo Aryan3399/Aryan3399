@@ -48,7 +48,7 @@ class AryanPatel:
 | 🌱 **Learning** | AI agentic testing: autonomous agents that plan, execute and analyse tests |
 | 🤖 **Exploring** | LLM-powered test generation, self-healing locators, AI-assisted bug triage, and MCP-based test tooling |
 | 🚀 **Comfortable with** | CI/CD pipelines, API testing, and reporting dashboards |
-| 💬 **Ask me about** | Test automation, API testing, CI/CD for QA, and AI in testing |
+| 💬 **Ask me about** | Test automation, API testing, CI/CD for QA, AI in testing, and breaking apps (legally 😉) |
 | ⚡ **Fun fact** | I'm CRAZY & CREATIVE, and I treat every bug like a puzzle |
  
 ---
